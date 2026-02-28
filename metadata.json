@@ -1,0 +1,5 @@
+{
+  "name": "GyanGuru – AI Powered ML Learning Assistant",
+  "description": "A production-ready AI learning platform that dynamically generates structured ML lessons, interactive quizzes, flashcards, and executable Python code sandboxes.",
+  "requestFramePermissions": []
+}
